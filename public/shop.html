@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>オンラインショップ｜株式会社ビックメイツ — ふくしまの“おいしい”を、ご自宅へ。</title>
+<meta name="description" content="喜多方ラーメン、会津味噌、福島の桃など、福島県産品をお届けする株式会社ビックメイツのオンラインショップです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+<a class="skip" href="#products">商品一覧へスキップ</a>
+
+<header class="sh-head">
+  <div class="wrap sh-head-in">
+    <a class="sh-logo" href="./"><img src="images/logo.png" alt="BIC MATES INC 株式会社ビックメイツ"></a>
+    <nav class="sh-nav" aria-label="ショップメニュー">
+      <a href="./">トップ</a>
+      <a href="#products">商品一覧</a>
+      <a href="#guide">ご利用ガイド</a>
+      <button class="cart-btn" id="openCart" aria-controls="cart" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h11l2-8H6.3"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>
+        <span>カート</span><b id="cartCount" aria-label="カート内の点数">0</b>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <p class="eyebrow">ONLINE SHOP</p>
+      <h1>ふくしまの“おいしい”を、<br>ご自宅へ。</h1>
+      <p class="hero-lead">キビタン号やマルシェでご好評の福島県産品を、産地から直接お届けします。</p>
+      <p class="hero-note" id="shipNote"></p>
+    </div>
+  </section>
+
+  <div class="notice" id="notice" role="status" hidden></div>
+
+  <section class="wrap sec" id="products" aria-labelledby="productsTitle">
+    <div class="sec-head">
+      <h2 id="productsTitle">商品一覧</h2>
+      <div class="chips" id="cats" role="tablist" aria-label="カテゴリで絞り込む"></div>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"><p class="loading">商品を読み込んでいます…</p></div>
+  </section>
+
+  <section class="guide" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <h2 id="guideTitle">ご利用ガイド</h2>
+      <div class="guide-grid">
+        <div class="g-card"><h3>送料について</h3><p id="guideShip">読み込み中…</p></div>
+        <div class="g-card"><h3>お支払い方法</h3><p>クレジットカード（Visa / Mastercard / JCB / American Express など）。お支払いは決済代行サービス Stripe の画面で行われ、カード情報が当社に保存されることはありません。</p></div>
+        <div class="g-card"><h3>お届けについて</h3><p id="guideDeliv">ご注文確認後、順次発送いたします。季節限定の果物は収穫時期に合わせての発送となります。</p></div>
+        <div class="g-card"><h3>お問い合わせ</h3><p>TEL <a href="tel:0249834742">024-983-4742</a>（9:00〜18:00／土・日・祝日除く）<br>MAIL <a href="mailto:info@bicmates.com">info@bicmates.com</a></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="sh-foot">
+  <div class="wrap foot-in">
+    <img src="images/logo-white.png" alt="BIC MATES INC 株式会社ビックメイツ" class="foot-logo">
+    <nav aria-label="フッター">
+      <a href="legal/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="legal/privacy.html">プライバシーポリシー</a>
+      <a href="./">コーポレートサイト</a>
+    </nav>
+    <p class="copy">© BIC MATES, Inc.</p>
+  </div>
+</footer>
+
+<!-- 商品詳細 -->
+<dialog id="detail" class="detail" aria-labelledby="dName">
+  <button class="x" id="closeDetail" aria-label="閉じる">×</button>
+  <div class="detail-in">
+    <div class="detail-img" id="dImg"></div>
+    <div class="detail-body">
+      <p class="d-cat" id="dCat"></p>
+      <h2 id="dName"></h2>
+      <p class="d-price"><b id="dPrice"></b><small>（税込）</small></p>
+      <p class="d-desc" id="dDesc"></p>
+      <div class="d-buy">
+        <div class="qty" role="group" aria-label="数量">
+          <button type="button" id="dMinus" aria-label="数量を減らす">−</button>
+          <output id="dQty">1</output>
+          <button type="button" id="dPlus" aria-label="数量を増やす">＋</button>
+        </div>
+        <button class="btn btn-primary" id="dAdd">カートに入れる</button>
+      </div>
+      <p class="d-note" id="dNote"></p>
+    </div>
+  </div>
+</dialog>
+
+<!-- カート -->
+<div class="cart-backdrop" id="cartBackdrop" hidden></div>
+<aside class="cart" id="cart" aria-label="ショッピングカート" aria-hidden="true">
+  <div class="cart-head">
+    <h2>ショッピングカート</h2>
+    <button class="x" id="closeCart" aria-label="カートを閉じる">×</button>
+  </div>
+  <div class="cart-body">
+    <ul class="cart-list" id="cartList"></ul>
+    <p class="cart-empty" id="cartEmpty">カートに商品が入っていません。</p>
+  </div>
+  <div class="cart-foot">
+    <dl class="sum">
+      <div><dt>小計</dt><dd id="sumSub">¥0</dd></div>
+      <div><dt>送料</dt><dd id="sumShip">¥0</dd></div>
+      <div class="total"><dt>合計（税込）</dt><dd id="sumTotal">¥0</dd></div>
+    </dl>
+    <p class="free-hint" id="freeHint"></p>
+    <p class="cart-error" id="cartError" role="alert"></p>
+    <button class="btn btn-primary btn-block" id="checkout">ご購入手続きへ</button>
+    <p class="secure"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>お支払いは Stripe の安全な決済画面で行います</p>
+    <p class="agree">ご購入手続きへ進むことで、<a href="legal/tokushoho.html">特定商取引法に基づく表記</a>および<a href="legal/privacy.html">プライバシーポリシー</a>に同意したものとみなします。</p>
+  </div>
+</aside>
+
+<script src="js/shop.js"></script>
+</body>
+</html>

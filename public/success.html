@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>ご注文ありがとうございました｜株式会社ビックメイツ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Shippori+Mincho+B1:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+<header class="sh-head"><div class="wrap sh-head-in"><a class="sh-logo" href="./"><img src="images/logo.png" alt="BIC MATES INC 株式会社ビックメイツ"></a><nav class="sh-nav"><a href="shop.html">ショップに戻る</a></nav></div></header>
+<main class="page">
+  <div class="done-card" id="card">
+    <div class="ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h1 id="title">ご注文内容を確認しています…</h1>
+    <p id="msg"></p>
+    <ul class="order-list" id="items" hidden></ul>
+    <p class="order-total" id="total" hidden><span>お支払い合計（税込・送料込）</span><span id="totalVal"></span></p>
+    <p class="done-actions"><a class="btn btn-primary" href="shop.html">お買い物を続ける</a></p>
+  </div>
+</main>
+<script src="js/success.js"></script>
+</body>
+</html>

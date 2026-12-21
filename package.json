@@ -1,0 +1,23 @@
+{
+  "name": "bicmates-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "株式会社ビックメイツ コーポレートサイト＋オンラインショップ（Stripe Checkout）",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.3.1",
+    "stripe": "^23.4.0"
+  }
+}

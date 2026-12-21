@@ -1,0 +1,112 @@
+{
+  "_README": "商品データ。price は税込の円（整数）。価格・内容量・在庫はすべて仮の値です。公開前に必ず実際の内容に書き換えてください。image は public/images/products/ に置いたファイル名（空なら写真準備中の表示になります）。",
+  "currency": "jpy",
+  "shipping": {
+    "_README": "送料（仮の値）。subtotal が freeThreshold 以上なら送料無料。",
+    "flatFee": 1000,
+    "freeThreshold": 10800,
+    "label": "全国一律送料（ヤマト運輸）",
+    "deliveryMinDays": 3,
+    "deliveryMaxDays": 7
+  },
+  "categories": [
+    { "id": "noodle", "name": "麺・ラーメン" },
+    { "id": "seasoning", "name": "味噌・調味料" },
+    { "id": "deli", "name": "郷土の味" },
+    { "id": "fruit", "name": "果物（季節限定）" },
+    { "id": "rice", "name": "お米" },
+    { "id": "gift", "name": "ギフト・セット" }
+  ],
+  "products": [
+    {
+      "id": "kitakata-ramen-4",
+      "name": "喜多方ラーメン 4食入（醤油スープ付）",
+      "category": "noodle",
+      "price": 1680,
+      "unit": "4食入",
+      "description": "もちもちとした平打ち縮れ麺が特徴の、喜多方を代表するご当地ラーメン。あっさりとした醤油スープ付きです。",
+      "image": "",
+      "available": true,
+      "maxQty": 10
+    },
+    {
+      "id": "aizu-miso-1kg",
+      "name": "会津味噌 1kg",
+      "category": "seasoning",
+      "price": 1200,
+      "unit": "1kg",
+      "description": "米麹をたっぷり使い、じっくり熟成させた会津の赤味噌。お味噌汁はもちろん、田楽や炒め物にも。",
+      "image": "",
+      "available": true,
+      "maxQty": 10
+    },
+    {
+      "id": "ika-ninjin-200",
+      "name": "いかにんじん 200g",
+      "category": "deli",
+      "price": 980,
+      "unit": "200g",
+      "description": "するめと人参を醤油ベースのタレで漬け込んだ、福島の家庭の味。ご飯のお供やお酒の肴に。",
+      "image": "",
+      "available": true,
+      "maxQty": 10
+    },
+    {
+      "id": "momo-2kg",
+      "name": "福島の桃 約2kg（6〜8玉）",
+      "category": "fruit",
+      "price": 4800,
+      "unit": "約2kg",
+      "description": "日照に恵まれた福島の果樹園で育った、香り高くジューシーな桃。収穫の時期に合わせて順次発送します（7月下旬〜9月）。",
+      "image": "",
+      "available": true,
+      "seasonal": true,
+      "maxQty": 5
+    },
+    {
+      "id": "anpo-gaki-6",
+      "name": "あんぽ柿 6個入",
+      "category": "fruit",
+      "price": 2400,
+      "unit": "6個入",
+      "description": "渋柿を硫黄で燻蒸して乾燥させた、とろりと柔らかな干し柿。冬季限定の伊達地方の名産品です（12月〜2月発送）。",
+      "image": "",
+      "available": true,
+      "seasonal": true,
+      "maxQty": 5
+    },
+    {
+      "id": "koshihikari-5kg",
+      "name": "福島県産コシヒカリ 5kg",
+      "category": "rice",
+      "price": 3500,
+      "unit": "5kg",
+      "description": "会津盆地の豊かな水で育ったコシヒカリ。粘りと甘みのバランスがよく、冷めてもおいしいお米です。",
+      "image": "",
+      "available": true,
+      "maxQty": 6
+    },
+    {
+      "id": "momo-juice-3",
+      "name": "桃ジュース 3本セット",
+      "category": "gift",
+      "price": 2700,
+      "unit": "500ml×3本",
+      "description": "福島県産の桃をぜいたくに使ったストレートジュース。とろりとした口当たりと濃厚な香りをお楽しみください。",
+      "image": "",
+      "available": true,
+      "maxQty": 6
+    },
+    {
+      "id": "ouen-set",
+      "name": "ふくしま応援セット",
+      "category": "gift",
+      "price": 5400,
+      "unit": "詰め合わせ",
+      "description": "喜多方ラーメン、会津味噌、いかにんじんなど、ふくしまの定番の味を詰め合わせた人気のセット。贈り物にもおすすめです。",
+      "image": "",
+      "available": true,
+      "maxQty": 5
+    }
+  ]
+}
